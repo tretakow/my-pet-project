@@ -1,0 +1,58 @@
+:root {
+  font-size: 16px;
+  font-family: 
+    'Segoe UI',
+    Tahoma,
+    Geneva,
+    Verdana,
+    sans-serif
+  ;
+
+  --inline-container: 1rem;
+  --rem-xl: 5rem;
+  --rem-large: 2rem;
+  --rem-medium: 1rem;
+  --rem-smal: 0.5rem;
+  --em-xl: 5em;
+  --em-large: 2em;
+  --em-medium: 1em;
+  --em-smal: 0.5em;
+
+  --White: #fff;
+  --LightGray: #eee;
+  --Orange: #f82;
+  --LightGreen: #7d3;
+  --Green: #262;
+  --DarkGrayBlue: #245;
+  --Black: #000;
+
+  --link-main-color:var(--White);
+  --link-active-color:var(--Orange);
+  --link-hover-color:var(--LightGray);
+  --link-shadow-main-color:var(--White);
+
+  --bg-primary-color:var(--DarkGrayBlue);
+  --bg-secondary-color:var(--LightGreen);
+  --bg-tertiary-color:var(--Green);
+}
+
+*, li {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-primary-color);
+}
+
+#__nuxt {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+}
